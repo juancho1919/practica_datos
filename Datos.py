@@ -1,10 +1,13 @@
+from typing import List
+
 class Datos:
     def __init__(self,nombre,apellido,edad,ciudad):
         self.apellido = apellido
         self.edad = edad
         self.ciudad = ciudad
         self.nombre = nombre
-       
+
+
     def g_nombre(self,listanombre):
         listanombre = []  
         listanombre.append(self.nombre)
@@ -23,8 +26,16 @@ class Datos:
         listaciudad.append(self.ciudad)
 
     def guardar(self,listadatos,listanombre,listaapellido,listaedad,listaciudad):
-            listadatos = []
-            listadatos.append(listaciudad,listanombre,listaapellido,listaedad)
+        listadatos = []
+        listadatos.append(listaciudad,listanombre,listaapellido,listaedad)
+
+    def mostrar(self,listadatos):
+        for person in listadatos:
+         if isinstance (person,Datos):
+             
+            print(person)
+
+    
 
     
 

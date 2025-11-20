@@ -1,5 +1,5 @@
 from Datos import Datos
-from typing import List
+
 
 
 
@@ -20,7 +20,12 @@ while True:
         da.apellido = apellido
         da.edad = edad
         da.ciudad = ciudad
-        print("datos guardados: ")
+        da.mostrar
+    elif opcion == "2":
+        print(da.mostrar)
+        
+        
+
         
         
 
