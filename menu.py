@@ -1,6 +1,6 @@
 from Datos import Datos
-
-
+from Datos import agregar_persona
+from Datos import mostrar_personas
 
 
 
@@ -13,16 +13,25 @@ while True:
     if opcion =="1":
         nombre = input("digite el nombre: ")
         apellido = input("digite el apellido: ")
-        edad = input("digite el edad: ")
+        
+        edad = int(input("digite el edad: "))
+        while True:
+            if edad < 0 and edad > 120:
+                print("edad no valida")
+            else:
+                print("edad valida")
+            break
         ciudad = input("digite la ciudad: ")
-        da = Datos(nombre,apellido,ciudad,nombre)
-        da.nombre = nombre
-        da.apellido = apellido
-        da.edad = edad
-        da.ciudad = ciudad
-        da.mostrar
+        agregar_persona(nombre, apellido, edad, ciudad)
     elif opcion == "2":
-        print(da.mostrar)
+        mostrar_personas()
+
+    elif opcion == "3":
+        print("Saliendo del programa...")
+        break
+
+    else:
+        print("Opción inválida, intenta de nuevo.")
         
         
 

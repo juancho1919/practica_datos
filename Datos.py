@@ -1,41 +1,25 @@
-from typing import List
-
 class Datos:
-    def __init__(self,nombre,apellido,edad,ciudad):
+    def __init__(self, nombre, apellido, edad, ciudad):
+        self.nombre = nombre
         self.apellido = apellido
         self.edad = edad
         self.ciudad = ciudad
-        self.nombre = nombre
 
 
-    def g_nombre(self,listanombre):
-        listanombre = []  
-        listanombre.append(self.nombre)
-           
-    
-    def g_apellido(self,listaapellido):
-        listaapellido = []
-        listaapellido.append(self.apellido)
-    
-    def g_edad(self,listaedad):
-        listaedad = []
-        listaedad.append(self.edad)
-    
-    def g_ciudad(self,listaciudad):
-        listaciudad = []
-        listaciudad.append(self.ciudad)
+# Aqui se pone lista única para guardar todas las personas
+listadatos = []
 
-    def guardar(self,listadatos,listanombre,listaapellido,listaedad,listaciudad):
-        listadatos = []
-        listadatos.append(listaciudad,listanombre,listaapellido,listaedad)
+def agregar_persona(nombre, apellido, edad, ciudad):
+    persona = Datos(nombre, apellido, edad, ciudad)
+    listadatos.append(persona)
 
-    def mostrar(self,listadatos):
-        for person in listadatos:
-         if isinstance (person,Datos):
-             
-            print(person)
-
-    
+def mostrar_personas():
+    if not listadatos:
+        print("No hay datos registrados.")
+    else:
+        for persona in listadatos:
+            # Aquí se acceden directamente a los atributos
+            print(f"{persona.nombre} {persona.apellido}, {persona.edad} años, vive en {persona.ciudad}")
 
     
 
