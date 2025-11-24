@@ -1,4 +1,3 @@
-from Datos import Datos
 from Datos import agregar_persona
 from Datos import mostrar_personas
 
@@ -15,6 +14,7 @@ while True:
         apellido = input("digite el apellido: ")
         
         edad = int(input("digite el edad: "))
+        #aqui se agrega una condicion para que se ingrese una edad aceptada
         while True:
             if edad < 0 and edad > 120:
                 print("edad no valida")
